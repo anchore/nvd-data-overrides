@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: '20 * * * MON-FRI'
+    - cron: '20 * * * *'
 
 concurrency:
   group: generate
